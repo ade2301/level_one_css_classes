@@ -1,0 +1,320 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #060F21;
+
+}
+main{
+    width: 1022px;
+    height: 450px;
+    background-color:#e7e2ce;
+    display: flex;
+    justify-content: space-between;
+    justify-self: center;
+    margin-top: 18vh;
+    align-items: flex-end;
+    color:  #e7e2ce;
+    background-color: #060F21;
+    
+}
+.bar{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 117px;
+    height: 450px;
+    align-items: flex-end;
+}
+.number1{
+    margin-left:-155px;
+    color: #e7e2ce;
+}
+.bars{
+    width: 117px;
+    height: 417px;
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 30px;
+}
+.number1{
+    font-size: 17px;
+    color: #e7e2ce;
+} 
+.blue1{
+    height: 202px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.red1{
+    height: 260px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 0.5s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.redbar1{
+    background-color: #C83A6F;
+    width: 58px;
+    height: 237px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px
+}
+.bluebar1{
+    background-color: #53C7DE;
+    width: 58px;
+    height: 179px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.bar{
+    display: flex;
+    justify-self: center;
+}
+.txt{
+    font-size: 20px;
+    font-weight: bolder;
+    color: #e7e2ce;;
+}
+
+
+
+/* second */
+.blue2{
+    height: 214px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 1s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.red2{
+    height: 290px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 1.5s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.bluebar2{
+    background-color: #53C7DE;
+    width: 58px;
+    height: 191px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.redbar2{
+    background-color: #C83A6F;
+    width: 58px;
+    height: 267px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px
+}
+.number2{
+    margin-left: -167px;
+    font-size: 17px;
+    color: #e7e2ce;
+}
+
+
+
+/* third */
+.blue3{
+    height: 219px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 2s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.red3{
+    height: 244px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 2.5s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.bluebar3{
+    background-color: #53C7DE;
+    width: 58px;
+    height: 196px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.redbar3{
+    background-color: #C83A6F;
+    width: 58px;
+    height: 221px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px
+}
+.number3{
+    margin-left: -175px;
+    font-size: 17px;
+    color: #e7e2ce;
+}
+
+
+
+/* fourth */
+.blue4{
+    height: 244px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 3s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.red4{
+    height: 219px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 3.5s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.bluebar4{
+    background-color: #53C7DE;
+    width: 58px;
+    height: 221px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.redbar4{
+    background-color: #C83A6F;
+    width: 58px;
+    height: 196px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px
+}
+.number4{
+    margin-left:-150px;
+    font-size: 17px;
+    color: #e7e2ce;
+}
+
+
+/* fifth */
+.blue5{
+    height: 240px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 4s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.red5{
+    height: 223px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 4.5s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.bluebar5{
+    background-color: #53C7DE;
+    width: 58px;
+    height: 217px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.redbar5{
+    background-color: #C83A6F;
+    width: 58px;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px
+}
+.number5{
+    margin-left:-150px;
+    font-size: 17px;
+    color: #e7e2ce;
+}
+
+
+
+
+.blue6{
+    height: 240px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 5s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.red6{
+    height: 223px;
+    width: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: jump 0.5s 5.5s ease-in forwards;
+    transform-origin: bottom;
+    visibility: hidden;
+}
+.bluebar6{
+    background-color: #53C7DE;
+    width: 58px;
+    height: 217px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.redbar6{
+    background-color: #C83A6F;
+    width: 58px;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px
+}
+.number6{
+    margin-left:-115px;
+    font-size: 17px;
+    color: #e7e2ce;
+    margin-left: -150px;
+}
+
+
+@keyframes jump {
+    from{
+        transform: scaleY(0);
+    }
+    to{
+        transform: scaleY(1);
+        visibility: visible;
+    }
+}
+
+@keyframes vis {
+    from{
+        visibility: hidden;
+    }
+    to{
+        visibility: visible;
+    }
+}

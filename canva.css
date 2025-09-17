@@ -1,0 +1,104 @@
+h1{
+    text-align: center;
+    font-size: 97px;
+    font-family: "Canva Sans", "Noto Sans Variable", "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+.were{
+    background-color:#7731D8;
+    color: white;
+    width: 64px;
+    height: 32px;
+    padding: 3px 10px;
+    font-family: "Canva Sans", "Noto Sans Variable", "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;;
+    border: none;
+    border-radius: 10px;
+}
+.fff{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.hcontainer{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.ccc{
+    background-color: black;
+}
+.text{
+    font-size: 18px;
+    text-align: center;
+    font-family:  "Canva Sans", "Noto Sans Variable", "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+.ses{
+    background-color: #7731D8;
+    border-radius: 10px;
+    border: none;
+    width: 134px;
+    height: 40px;
+    color: white;
+    font-size: 15px;
+}
+.piccontainer div{
+    background-color: black;
+    width: 160px;
+    height: 239px;
+    border-radius: 20px;
+    padding-top: 20px;
+    padding-left: 20px;
+    box-shadow: inset;
+    color: white;
+    cursor: pointer;
+    gap: 5px;
+}
+.piccontainer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 25px;
+}
+.a{
+    background-image: url(/images/canva-com/Social_africa.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.b{
+    background-image: url(/images/canva-com/Docs_africa.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.c{
+    background-image: url(/images/canva-com/Presentations_africa2x.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.d{
+    background-image: url(/images/canva-com/Sheets_africa.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.e{
+    background-image: url(/images/canva-com/Photos_africa2x.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.f{
+    background-image: url(/images/canva-com/Websites_africa.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.g{
+    background-image: url(/images/canva-com/Videos_africa.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}

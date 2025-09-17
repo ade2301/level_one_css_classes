@@ -1,0 +1,242 @@
+body{
+    max-width: 100%;
+    /* overflow: hidden; */
+    height: 200vh
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    width: auto;
+    height: 50px;
+    padding: 20px 15px;
+    position: sticky;
+    top: 0;
+
+}
+.navLeft{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 15px;
+    
+}
+.corner{
+    width: 150px;
+    height: 30px;
+    border-radius: 25px;
+    border: 1px solid gray;
+    padding: 5px 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+}
+.circle{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: #649937;
+    text-align: center;
+    color: white;
+}
+.navRight{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+.navLeft:hover{
+    background-color: #f7f8f2;
+    border-radius: 19px;
+}
+.corner:hover{
+    background: #f7f8f2;
+
+}
+.plus99{
+    color: white;
+    background-color: red;
+    border-radius: 10px;
+    font-size: 10px;
+    text-align: center;
+    padding: 2px;
+    position: absolute;
+    margin-top: -37px;
+    margin-left: 7px;
+}
+.notification{
+    position: relative;
+    margin-top: 2px;
+    padding: 15px 5px 5px 5px;
+    border-radius: 10px;
+}
+.notification:hover{
+    background-color: #f7f8f2;
+}
+.notify{
+    background-color: black;
+    color: white;
+    border-radius: 12px;
+    padding: 10px 12px;
+    position: absolute;
+    margin-top: 15px;
+    margin-left: -30px;
+    display: none;
+    font-family: sans-serif;
+}
+.notification:hover .notify{
+    display: block;
+}
+.message{
+    padding-top: 8px;
+}
+.hcirc{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+
+}
+.shh{
+    width: 70px;
+    margin-left: -10px;
+    font-size: 12px;
+    margin-top: 40px;
+}
+
+
+
+
+.acc{
+    width: 150px;
+    margin-left: -140px;
+    font-size: 12px;
+}
+.xx{
+    margin-top: -5 px
+}
+
+.card{
+    width: 16%;
+    height: 120px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10px;
+    padding-right: 20px;
+}
+.c1{
+    background-color:#D0D1CF;   
+    padding-left: 20px;
+
+}
+
+.c2{
+    background-color:#8B8884;
+    padding-left: 20px;
+}
+.c3{
+    background-color:#B6ADAA;
+    padding-left: 20px;
+}
+.c4{
+    background-color:#EDDDBB ;
+}
+.c5{
+    background-color:#BDBBB2 ;
+}
+.foryou{
+    display: flex;
+    justify-content: space-evenly;
+}
+.cimg div{
+    width: 50px;
+    height: 70px;
+    border-radius: 20px;
+    border: 2px solid white;
+    top: -40px;
+    position: absolute;
+    background-size: cover;
+}
+.cimg{
+    display: flex;
+    position: relative;
+}
+.cimg div:nth-child(1){
+    background-image: url(./images/canva-com/Instagram_africa.jpg);
+    transform: rotate(-25deg);
+}
+.cimg div:nth-child(2){
+    background-image: url(/images/canva-com/Docs_africa.jpg);
+    left:10px;
+    transform: rotate(5deg);
+}
+.cimg div:nth-child(3){
+    background-image: url(/images/canva-com/Photos_africa2x.jpg);
+    left: 30px;
+    transform: rotate(20deg);
+}
+.ctxt span:first-child{
+    font-size: 10px;
+}
+.ctxt span:last-child{
+    font-size: 17px;
+    font-weight: bold;
+}
+.fixed{
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    display: flex;
+    position: fixed;
+    right: 20px;
+    bottom: 10px;
+    cursor: pointer;
+}
+.for{
+    text-decoration: underline;
+    font-weight: bolder;
+    text-align: center;
+    font-family: sans-serif;
+    
+
+
+}
+.fixedhover{
+    background-color: black;
+    color: white;
+    padding: 5px 8px;
+    text-align: center;
+    border-radius: 15px;
+    font-size: 10px;
+    position: absolute;
+    bottom: 30px;
+    right: 0;
+    display: none;
+}
+.fixed:hover.fixedhover{
+    display: block;
+}
+main{
+    margin: 20px 10px;
+    display: flex;
+}
+.colcard{
+    width: 200px;
+    height: 350px;
+    border-radius: 15px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.cci1{
+    background-image: url(/images/canva-com/Videos_africa.jpg);
+}
+/* https://go.microsoft.com/fwlink/?linkid=852118 */

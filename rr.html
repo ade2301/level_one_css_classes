@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Three Transform Animations</title>
+    <style>
+    body {
+        background: #f0f0f0;
+        margin: 0;
+        padding: 50px 0;    
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 100px;
+        font-family: Arial, sans-serif;
+    }
+
+    
+    .circle {
+        width: 80px;
+        height: 80px;
+        background: #3498db;
+        border-radius: 50%;
+        animation: bounce 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes bounce {
+        from {
+        transform: translateY(0) scaleY(1);
+        }
+        to {
+        transform: translateY(-50px) scaleY(0.7);
+        }
+    }
+
+    /* 2. Rotating & Moving Square */
+    .square {
+        width: 80px;
+        height: 80px;
+        background: #e74c3c;
+        animation: spinMove 3s linear infinite;
+    }
+
+    @keyframes spinMove {
+        0% {
+        transform: rotate(0deg) translateX(0);
+        }
+        50% {
+        transform: rotate(180deg) translateX(100px);
+        }
+        100% {
+        transform: rotate(360deg) translateX(0);
+        }
+    }
+
+    /* 3. Skewing Rectangle */
+    .rect {
+        width: 150px;
+        height: 60px;
+        background: #2ecc71;
+        animation: lean 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes lean {
+        from {
+        transform: skewX(0deg);
+        }
+        to {
+        transform: skewX(20deg);
+        }
+    }
+    </style>
+</head>
+<body>
+
+    <div class="circle"></div>
+    <div class="square"></div>
+    <div class="rect"></div>
+
+</body>
+</html>
+

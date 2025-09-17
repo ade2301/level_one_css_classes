@@ -1,0 +1,270 @@
+*{
+    box-sizing: border-box;
+}
+
+.gbogbore{
+    width: 1030px;
+    justify-self: center;
+    align-items: center;
+    margin-top:150px;
+}
+.line1{
+    width: 1030px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+}
+.line2{
+    width: 1030px;
+    height: 150px;
+    display: flex;
+}
+.line3{
+    width: 1030px;
+    height: 100px;
+    background-color: #00886C;
+    padding-top: 15px;
+    animation: down 0.3s 0.6s forwards;
+    opacity: 0;
+}
+.line4{
+    width: 1030px;
+    height: 150px;
+    background-color: black;
+    background-color: #0089FF;
+    padding-top: 20px;
+    animation: down 0.3s forwards;
+    opacity: 0;
+}
+
+.l1{
+    width: 412px;
+    height: 43px;
+    background-color: #060F21;
+    padding-left: 20px;
+    padding-right: 20px;
+    animation: down 0.3s 2.1s forwards;
+    opacity: 0;
+    
+}
+.l2{
+    width: 618px;
+    height: 43px;
+    background-color: #EA417D;
+    padding-left: 20px;
+    padding-right: 20px;
+    animation: down 0.3s 1.8s forwards;
+    opacity: 0;
+}
+.li1{
+    width: 310px;
+    height: 150px;
+    background-color: #F16818;
+    padding-left: 20px;
+    padding-right: 20px;
+    animation: down 0.3s 1.8s forwards;
+    opacity: 0;
+
+}
+.li2{
+    display: flex;
+    flex-direction: column;
+}
+.li3{
+    height: 50px;
+    width: 720px;
+    background-color: #FFE201;
+    animation: down 0.3s 1.5s forwards;
+    opacity: 0;
+    
+}
+.li4{
+    height: 100px;
+    width: 720px;
+    background-color: #6624CE;
+    animation: down 0.3s 1.2s forwards;
+    opacity: 0;
+}
+.percent1{
+    color: #FBEBFF;
+    font-size: 25px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.value1{
+    color: #FBEBFF;
+    font-size: small;
+    font-family: serif;
+}
+.l1txt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+}
+
+
+
+
+.percent2{
+    color: #FBEBFF;
+    font-size: 25px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.value2{
+    color: #FBEBFF;
+    font-size: small;
+    font-family: serif;
+}
+.l2txt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+}
+
+
+
+
+
+
+.percent3{
+    color: #060F21;
+    font-size: 45px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.value3{
+    color: #060F21;
+    font-size: medium;
+    font-family: serif;
+}
+.l3txt{
+    display: flex;
+    flex-direction: column;
+    margin-top: 5px;
+    gap: 50px;
+}
+
+
+
+
+.percent4{
+    color: #060F21;
+    font-size: 25px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.value4{
+    color: #060F21;
+    font-size: small;
+    font-family: serif;
+}
+.l4txt{
+    display: flex;
+    margin-top: 8px;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+
+
+
+
+
+.percent5{
+    color:  #FBEBFF;
+    font-size: 45px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.value5{
+    color:  #FBEBFF;
+    font-size: medium;
+    font-family: serif;
+}
+.l5txt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 17px;
+    gap: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+
+
+
+
+.percent6{
+    color:  #FBEBFF;
+    font-size: 55px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.value6{
+    color:  #FBEBFF;
+    font-size: large;
+    font-family: serif;
+}
+.l6txt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+
+
+
+
+
+
+
+.percent7{
+    color:  #FBEBFF;
+    font-size: 70px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.value7{
+    color:  #FBEBFF;
+    font-size: larger;
+    font-family: serif;
+}
+.l7txt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+
+
+
+
+
+
+
+@keyframes down {
+    0%{
+        transform: translateY(-70vh);
+        opacity: 0;
+    }
+    25%{
+        opacity: 0.5;
+    }
+
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}

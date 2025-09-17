@@ -1,0 +1,54 @@
+.square{
+    width: 200px;
+    height: 200px;
+    background-color: black;
+    transform: translate(100px, 50px);
+    /* translateX translateY translateY translate3d*/
+    transform: rotateX('250deg');
+}                    
+.pic{
+    transform: rotateY(360deg);
+    margin-top: 100px;
+}        
+.circle{
+    width: 300px;    height: 300px;
+    background-color: red; 
+    border-radius: 50%;
+    margin-top:  30px;
+    transform: scale(0.3);
+    animation: zoom 10s ease infinite;
+}          
+.rect{
+    width: 200px;
+    height: 100px;
+    background-color: green;
+    margin-bottom: 30px;
+    transform: translate(0);
+    animation: run 10s alternate infinite;
+
+}
+@keyframes zoom {
+    to{
+        transform: scale(0.7);
+        background-color: indigo;
+    }
+}
+@keyframes run {
+    to{
+        transform: translate(80vw, -10vh);
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+    }
+}
+.rolling_text{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

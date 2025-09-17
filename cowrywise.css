@@ -1,0 +1,349 @@
+body{
+    overflow-x: hidden;
+    margin: 0;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+    margin: 0;
+    height:10vh;
+    padding-left: 15px;
+    padding-right: 15px;
+    position: sticky;
+    width: 100vw;
+    top: 0;
+    background-color: #fff;
+    box-shadow: 5px  5px 10px rgb(0, 0, 0, .2);
+    
+}
+.left{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.navlinks{
+    display: flex;
+    gap: 30px;
+    color: gray;
+    font-size: 18px;
+}
+
+.log{
+    width: 50px;
+    height: 45px;
+    border: none;
+    font-size: medium;
+    background-color: white;
+    color: #0066F5;
+    font-weight: bold;
+
+}
+.Sign{
+    width: 162px;
+    height: 45px;
+    color: white;
+    background-color: #0066F5;
+    border: none;
+    border-radius: 10px;
+}
+.right{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    position: fixed;
+    left: 1100px;
+}
+.three{
+    display: none;
+}
+.blueContainer{
+width: 97.1vw;
+    height: 80vh;
+    background-color:  #0066F5;
+    padding: 20px 10px 5px 15px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: none;
+    animation: open 0.3s ;
+    transform-origin: top;
+}
+.first_three span{
+    font-size: 35px;
+    color: white;
+    display: block;
+    margin-bottom: 20px;
+    animation: flows 0.5s 0.3s ease forwards;
+    visibility: hidden;
+}
+.other_links span{
+    font-size: 24px;
+    display: block;
+    color: #80b3fa;
+    margin-bottom: 15px;
+    animation: flows 0.5s ease 0.5s forwards;
+    visibility: hidden;
+}
+.other_links{
+    margin-top: 60px;
+}
+.first_three{
+    margin-top: 40px;
+}
+.menu_container:hover .blueContainer{
+    display: block;
+}
+.menu_container{
+    display: none;
+}
+.x{
+    position: absolute;
+    right: 25px;
+}
+@media (max-width:980px) {
+    .right{
+        display: none;
+    }
+    .navlinks{
+        display: none;
+    }
+    .three{
+        display: block;
+    }
+    .menu_container{
+        display: block;
+    }
+}
+
+@media (max-width:690px) {
+    /* nav{
+        background-color: #0066F5;
+    } */
+}
+@keyframes flows {
+    from{
+        transform: translateY(20px);
+    }
+    to{
+        transform: translateY(0);
+        visibility: visible;
+    }
+}
+@keyframes open {
+    from{
+        transform: scaleY(0);
+    }
+    to{
+        transform: scaleY(1);
+    }
+}
+.main{
+    height: 120vh;
+    width: 100vw;
+    overflow-y: hidden !important;
+    overflow-x: hidden !important;
+}
+video{
+    height: 150vh;
+    margin-top: -5vh;
+    width: 150vw;
+    margin-left: -15vw;
+    width: 110wv;
+    position: relative;
+    z-index: -1;
+}
+.content{
+    position: absolute;
+    top: 24vh;
+    left: 2vw;
+    z-index: -1;
+}
+.money{
+    font-size: 80px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #082552;
+    font-weight: bolder;
+}
+
+.invest{
+    margin-top: -50px;
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: normal;
+    color: #082552;
+    opacity: 0.95;
+}
+.box{
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: normal;
+    background-color: #C8C8C8;
+    color: #737373;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius:20px ;
+    border-top-right-radius: 15px;
+}
+.b2{
+    visibility: hidden;
+}
+#email{
+    width: 305px;
+    height: 50px;
+    border-radius: 7px;
+    border: none;
+}
+.btn{
+    height: 54px;
+    width: 178px;
+    border-radius: 7px;
+    color: white;
+    border: none;
+    font-size: 15px;
+    background-color: #0066F5;
+    font-weight: bold;
+    text-align: center;
+}
+.rer{
+    display: flex;
+    border: none;
+    align-items: center;
+    margin-top: 20px;
+    gap: 8px;
+}
+#email::placeholder{
+    padding-left: 20px;
+    font-size: 20px;
+    justify-self: center;
+}
+
+.ours{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-top: 250px;
+    /* margin-left: 30px; */
+    background-color: white;
+    width: auto;
+    height: 120vh;
+    margin-left: 5vw;
+    justify-content: space-between;
+}
+.hoj{
+    color: #082552;
+    font-size: 80px;
+    margin-left: 20px;
+    font-weight: bolder;
+}
+
+.fin{
+    font-size: 80px;
+    color: #082552;
+    font-weight: normal;
+}
+
+.goi{
+    font-size: 30px;
+    margin-left: 50px;
+    color: #082552;
+}
+
+.built{
+    font-size: 20px;
+    margin-left: 50px;
+    background-color: #0066f5;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+}
+
+.pry{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+    color: grey;
+    border: none;
+    margin-top: -270px;
+    margin-left: 120px;
+}
+
+.pry2{
+    width: 250px;
+    height: 100px;
+    margin: 1px ;
+    background-color: white;
+    margin-left: -120px;
+    margin-top: -30px;
+    box-shadow: 0 0 0 1px #e3e1e1fc;
+    position: absolute;
+    padding: -5px;
+    text-align: center;
+    border-radius: 10px;
+    fill: white;
+    background-color: white;
+}
+
+
+
+.flop{
+    color: #082552;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.uty{
+    margin-top: -260px;
+    margin-left:312px;
+}.flo{
+    color: #082552;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.pry3{
+    margin-top: 90px;
+    margin-left:25px;
+    border:none;
+    box-shadow: 0 0 0 1px #e3e1e1fc;
+    width: 250px;
+    height: 100px;
+    position: absolute;
+    padding: -5px;
+    text-align: center;
+    border-radius: 10px;
+    fill: white;
+    background-color: white;
+}
+
+.yup{
+    margin-top: -50px;
+    margin-left: 140px;
+    border:none;
+    box-shadow: 0 0 0 1px #e3e1e1fc;
+    width: 250px;
+    height: 100px;
+    position: absolute;
+    padding: -5px;
+    text-align: center;
+    border-radius: 10px;
+    fill: white;
+    background-color: white;
+    justify-content: center;
+    text-align: center;
+}
+
+.flow{
+    color: #082552;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.guff{
+    margin-top: 0px;
+    margin-left:0px;
+}
+

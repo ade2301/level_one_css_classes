@@ -1,0 +1,287 @@
+*{
+    margin: 0;
+}
+.container{
+    width: 100%px;
+    height: 50vh;
+    background-color: black;
+}
+@media (max-width:480px) {
+    .container{
+        background-color: red;
+    }
+}
+
+@media (min-width:481px) and (max-width:1023px) {
+    .container{
+        background-color: violet;
+    }
+}
+@media (min-width:1024px) and (max-width:1440px) {
+    .container{
+        background-color: indianred;
+    }
+}
+@media (min-width:1441px) {
+    .container{
+        background-color:aquamarine;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.card{
+    width: 28vw;
+    height: 45vh;
+    border-radius: 10px;
+}
+
+.card1{
+    background-color: violet;
+}
+.card2{
+    background-color:orange;
+}
+.card3{
+    background-color: magenta;
+}
+.card4{
+    background-color: burlywood;
+}
+.card5{
+    background-color: brown;
+}
+.card6{
+    background-color: red;
+}
+
+.cards{
+    display: grid;
+    justify-self: center;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+    margin: 0;
+    height:10vh;
+    padding-left: 15px;
+    padding-right: 15px;
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    box-shadow: 5px  5px 10px rgb(0, 0, 0, .2);
+}
+.left{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.navlinks{
+    display: flex;
+    gap: 30px;
+    color: gray;
+    font-size: 18px;
+}
+
+.log{
+    width: 50px;
+    height: 45px;
+    border: none;
+    font-size: medium;
+    background-color: white;
+    color: #0066F5;
+    font-weight: bold;
+
+}
+.Sign{
+    width: 162px;
+    height: 45px;
+    color: white;
+    background-color: #0066F5;
+    border: none;
+    border-radius: 10px;
+}
+.right{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.three{
+    display: none;
+}
+.blueContainer{
+width: 97.1vw;
+    height: 80vh;
+    background-color:  #0066F5;
+    padding: 20px 10px 5px 15px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: none;
+    animation: open 0.3s ;
+    transform-origin: top;
+}
+.first_three span{
+    font-size: 35px;
+    color: white;
+    display: block;
+    margin-bottom: 20px;
+    animation: flows 0.5s 0.3s ease forwards;
+    visibility: hidden;
+}
+.other_links span{
+    font-size: 24px;
+    display: block;
+    color: #80b3fa;
+    margin-bottom: 15px;
+    animation: flows 0.5s ease 0.5s forwards;
+    visibility: hidden;
+}
+.other_links{
+    margin-top: 60px;
+}
+.first_three{
+    margin-top: 40px;
+}
+.menu_container:hover .blueContainer{
+    display: block;
+}
+.menu_container{
+    display: none;
+}
+.x{
+    position: absolute;
+    right: 25px;
+}
+
+
+
+
+@media (max-width:980px) {
+    .right{
+        display: none;
+    }
+    .navlinks{
+        display: none;
+    }
+    .three{
+        display: block;
+    }
+    .menu_container{
+        display: block;
+    }
+}
+
+@media (max-width:690px) {
+    /* nav{
+        background-color: #0066F5;
+    } */
+}
+
+
+@keyframes flows {
+    from{
+        transform: translateY(20px);
+    }
+    to{
+        transform: translateY(0);
+        visibility: visible;
+    }
+}
+@keyframes open {
+    from{
+        transform: scaleY(0);
+    }
+    to{
+        transform: scaleY(1);
+    }
+}
+
+
+
+
+
+.main{
+    width: 100vw;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.side{
+    width: 50vw;
+    height: 80vh;
+    background-color: #D1CED3;
+}
+
+.video{
+    width: 50vw;
+    height: 250px;
+}
+
+.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:480px) {
+    .cards{
+        grid-template-columns: 1fr;
+        width: 80vw;
+        align-items: center;
+    
+    }
+}
+
+@media (min-width:481px) and (max-width:1023px) {
+    .cards{
+        grid-template-columns: 1fr 1fr;
+        width: 40vw;
+    }
+}
+@media (min-width:1024px) and (max-width:1440px) {
+    .cards{
+        grid-template-columns:1fr 1fr;
+    }
+}
+@media (min-width:1441px) {
+    .cards{
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+
+

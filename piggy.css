@@ -1,0 +1,77 @@
+body{
+    max-width: 100%;
+    overflow: hidden;
+}
+nav{
+    margin-left: 70px;
+    margin-top: 25px;
+    width: 100%;
+    background-color: white;
+    margin-right: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.save{
+    display: flex;
+    align-items: center;
+    color: #3D4F60;
+    font-size: 18px;
+    font-family: sans-serif;
+    cursor: pointer;
+    position: relative;
+}
+.ss{
+    color: #3D4F60;
+    font-size: 18px;
+    font-family: sans-serif;
+    cursor: pointer;
+}
+.left{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+}
+.Sign{
+    color: #122231;
+    border: 1px solid #122231;
+    width: 92px;
+    height: 51px;
+    background-color: white;
+    border-radius: 15px;
+    font-size: 18px;
+    font-family: sans-serif;
+}
+.Create{
+    background-color: #122231;
+    bottom: none;
+    border-radius: 15px;
+    color: white;
+    width: 191px;
+    font-size: 18px;
+    height: 53px;
+    font-family:sans-serif serif;
+
+}
+.right{
+    display: flex;
+    gap: 5px;
+    margin-right: 140px;
+    
+}
+.dropd{
+    width: 400px;
+    height: 350px;
+    background-color: #F3F7F9;
+    top: 100%;
+    bottom: 0%;
+    border-radius: 10px;
+    position: absolute;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.save:hover .dropd{
+    display: block;
+}
